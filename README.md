@@ -7,6 +7,16 @@ The application is hosted with GitHub Pages and embedded into the main
 ELMO Hoops Wix website. Booster Board member information and the current
 season are maintained in Google Sheets.
 
+## Website Maintenance Guide
+
+For routine website maintenance, annual season rollover, Booster Board
+updates, Wix publishing, and Website Manager handoff, start with the
+[ELMO Hoops Website Maintenance Guide](https://github.com/elmohoops/.github/blob/main/docs/WEBSITE_MAINTENANCE.md).
+
+This README provides application-specific technical documentation.
+Routine Booster Board updates normally require only Google Sheets and,
+when iframe sizing needs adjustment, Wix.
+
 ## Live Sites
 
 Main website:
@@ -131,7 +141,8 @@ Examples:
 -   Website Manager
 
 Position is free text so that Board roles can change from season to
-season.
+season. For example, update team representative titles to reflect the
+active teams when appropriate. No application code changes are required.
 
 #### Name
 
@@ -424,6 +435,10 @@ Manager has access to:
 -   ELMO Hoops GitHub organization
 -   ELMO Hoops Google account and Booster Board spreadsheet
 -   Any other program accounts required to maintain the website
+
+As part of the handoff, review the [Website Maintenance Guide](https://github.com/elmohoops/.github/blob/main/docs/WEBSITE_MAINTENANCE.md)
+with the incoming Website Manager and verify that they can update Board
+information in Google Sheets and check the desktop and mobile Wix layouts.
 
 ## Related Applications
 
